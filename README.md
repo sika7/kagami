@@ -28,48 +28,6 @@
 - 多対多の関係性による情報の整理
 - 複数形式のエビデンス（PDF、画像、音声、サイト、数式）
 
-## 技術スタック
-
-- **バックエンド**: Laravel (PHP 8.x)
-- **フロントエンド**: React with Next.js (TypeScript) ※初期フェーズはSPAモードで使用
-
-## 開発環境セットアップ
-
-### バックエンド (Laravel)
-
-```bash
-cd backend
-composer install
-php artisan migrate
-php artisan serve
-```
-
-### フロントエンド (Next.js)
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-## テスト実行
-
-### バックエンド
-
-```bash
-cd backend
-php artisan test
-```
-
-### フロントエンド
-
-```bash
-cd frontend
-npm run lint
-npm run typecheck
-npm test
-```
-
 ## 方針
 
 - オープンソースでの基本機能提供
@@ -87,8 +45,3 @@ npm test
 - 相手を尊重する議論（誹謗中傷、論破目的の投稿は禁止）
 - センシティブな内容は適切に管理
 
-## 対象ユーザー
-
-- 専門家（情報検索、投稿）
-- 一般消費者（情報閲覧、アイデア発案）
-- AI開発者（学習データ取得、API連携）
